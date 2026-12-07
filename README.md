@@ -37,7 +37,7 @@ Os arquivos CSV podem ser lidos diretamente do GitHub em um notebook do Google C
 import pandas as pd
 
 url = "https://raw.githubusercontent.com/microhub-project/file-analysis/main/data_simulacao1.csv"
-df = pd.read_csv(url) ou df <- read.csv(url)_
+df = pd.read_csv(url) ou df <- read.csv(url)
 df.head()
 ```
 Também é possível enviar o arquivo manualmente para o Colab (aba **Arquivos**, ícone de upload) e carregá-lo com `pd.read_csv("data_simulacao1.csv")`.

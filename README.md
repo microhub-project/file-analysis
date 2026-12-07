@@ -29,6 +29,24 @@ Os dados gerados pelas simulações ficam salvos em ".csv", prontos para serem c
             'data_hora',
             'valor_estimado'.
 
+## Análise no Google Colab
+
+Os arquivos CSV podem ser lidos diretamente do GitHub em um notebook do Google Colab, sem precisar baixá-los:
+
+```python
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/microhub-project/file-analysis/main/data_simulacao1.csv"
+df = pd.read_csv(url) ou df <- read.csv(url)_
+df.head()
+```
+Também é possível enviar o arquivo manualmente para o Colab (aba **Arquivos**, ícone de upload) e carregá-lo com `pd.read_csv("data_simulacao1.csv")`.
+
+## Tecnologias
+
+- Python 3.2
+- Bibliotecas importadas: csv, random e time
+
 ## Equipe MicroHub
  
 - [Amanda Cardoso Reys](https://github.com/amandareys)
